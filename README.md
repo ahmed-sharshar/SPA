@@ -5,6 +5,8 @@ experience replay baselines, ER-ACE, DER++, SPA-AT, pixel-space PGD adversarial
 training, a PAD-style phase proxy, and spectral ablations used to evaluate the
 role of phase, amplitude, saliency allocation, and color space.
 
+<img width="1457" height="531" alt="spa" src="https://github.com/user-attachments/assets/c6dd34bc-0dcb-412f-b000-3e2ee89d98a2" />
+
 The main entry point is `main.py`. Experiments are organized as task-incremental
 streams over split CIFAR-10, split CIFAR-100, split Tiny-ImageNet, split
 BloodMNIST, CORe50, and a hospital-domain split of Camelyon17.
