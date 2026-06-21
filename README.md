@@ -1,6 +1,6 @@
 # SPA-AT Continual Learning
 
-This repository contains a PyTorch implementation of This is the official implementation of "SPA: Phase Spectrum based Adversarial Training for Robust Continual Learning" Paper. The code supports standard
+This repository contains a PyTorch implementation of This is the official implementation of "SPA-AT: Robust Continual Learning through Stable Phase Spectrum based Adversarial Training" Paper. The code supports standard
 experience replay baselines, ER-ACE, DER++, SPA-AT, pixel-space PGD adversarial
 training, a PAD-style phase proxy, and spectral ablations used to evaluate the
 role of phase, amplitude, saliency allocation, and color space.
